@@ -148,7 +148,7 @@ let shell = '';
 function panel() {
   const s = $('side'), key = st.sel || 'all', r = st.sel && now.rows.find(r => r.b.id === st.sel);
   if (shell !== key) { shell = key;
-    s.innerHTML = r ? `<h2></h2><div id="info"></div><label for="cap">這棟的限速：<b id="capv"></b></label><input type="range" id="cap" min="5" max="100" step="5"><div class="row"><button id="uncap">取消限速</button><button id="back">看全校</button></div>` : `<h2>全校</h2><div id="info"></div><div class="row"><button id="clear">清除全部限速</button></div>`;
+    s.innerHTML = r ? `<h2></h2><div id="info"></div><label for="cap">這棟的限速：<b id="capv"></b></label><input type="range" id="cap" min="5" max="100" step="5">${r.b.id === 'w260864150' ? '<div class="row"><a class="go" href="building.html">進入大樓內部</a></div>' : ''}<div class="row"><button id="uncap">取消限速</button><button id="back">看全校</button></div>` : `<h2>全校</h2><div id="info"></div><div class="row"><button id="clear">清除全部限速</button></div>`;
     if (r) { s.querySelector('h2').textContent = r.b.name; $('cap').value = (st.caps[r.b.id] ?? 1) * 100; $('cap').oninput = e => { const v = e.target.value / 100; if (v >= 1) delete st.caps[r.b.id]; else st.caps[r.b.id] = v; recalc(); }; $('uncap').onclick = () => { delete st.caps[r.b.id]; $('cap').value = 100; recalc(); }; $('back').onclick = () => pick(null); }
     else $('clear').onclick = () => { st.caps = {}; recalc(); };
   }

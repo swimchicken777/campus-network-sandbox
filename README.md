@@ -10,7 +10,15 @@
 
 下載後直接點兩下 `index.html`，不用安裝，也不用開伺服器。`classic.html` 是比較樸素的版本。
 
-## 可以玩什麼
+## 大樓內部
+
+`building.html` 以資訊電機館為範例，可以從整棟、樓層、教室一路點到單台電腦，看網路用量、CPU 和硬碟。外框是真的，**隔間、電腦和數字都是示意**。
+
+![主機房裡的硬碟使用率](docs/building.png)
+
+要接真資料請看 [後端資料格式](docs/後端資料格式.md)。
+
+## 校園模擬可以玩什麼
 
 | 情境 | 看什麼 |
 |---|---|
@@ -25,6 +33,8 @@
 
 - `sim.js`：流量模擬，瀏覽器和 Node 共用
 - `app.js`：3D 畫面（Three.js）
+- `building.js`、`data/layout.js`、`config.js`：大樓內部的畫面、版面、設定
+- `tools/check-status.js`：檢查後端給的資料格式
 - `tools/check-sim.js`：檢查模擬，執行 `node tools/check-sim.js`
 - `tools/build-data.js`：從 OpenStreetMap 重新產生地圖資料，要先下載原始檔：
 

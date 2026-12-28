@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大樓網路透視</title>
+<style>
+:root{color-scheme:light;--k:#121415;--w:#e9ebe9;--y:#fff000;--mute:#565c5c;--num:Bahnschrift,"DIN Alternate","Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0}
+body{overflow:hidden;background:#0b0e0f;color:var(--k);font:16px/1.5 "Microsoft JhengHei","Noto Sans TC",sans-serif}
+#view{position:fixed;inset:0;display:block;width:100%;height:100%;touch-action:none}
+button,a.b{font:inherit;cursor:pointer;min-height:40px;border:0;background:#2c3335;color:#fff;padding:4px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+button:hover,a.b:hover{background:#4a5457}button[aria-pressed=true]{background:var(--y);color:var(--k);font-weight:700}
+:focus-visible{outline:3px solid #ff5a1f;outline-offset:-3px}
+section{position:fixed}p{margin:0}.m{color:var(--mute);font-size:14px}
+#top{left:20px;top:20px;width:300px}#name{background:var(--k);color:#fff;padding:14px 16px 12px;border-left:12px solid var(--y)}h1{font-size:30px;line-height:1.1;margin:0;font-weight:800}
+#src{background:var(--w);padding:8px 16px;font-size:14px}#src::before{content:"";display:block;height:8px;margin:-8px -16px 8px;background:repeating-linear-gradient(-45deg,var(--y) 0 9px,var(--k) 9px 18px)}#src.err{background:#d42a12;color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:3px;margin-top:10px}.row>*{flex:1 1 28%;padding:4px 8px;font-size:15px}
+#path{left:50%;top:20px;transform:translateX(-50%);display:flex;gap:3px}#path button:last-child{background:var(--y);color:var(--k);font-weight:700}
+#side{right:20px;top:20px;width:320px;max-height:calc(100% - 100px);overflow:auto;background:var(--w);padding:0 16px 14px}
+h2{font-size:22px;line-height:1.25;margin:0 -16px 10px;padding:10px 16px;background:var(--y);border-bottom:4px solid var(--k);font-weight:800;position:sticky;top:0;z-index:1}
+.bar{margin-top:9px;font-size:15px}.bar div{display:flex;justify-content:space-between;gap:8px}.bar span+span{font:700 17px/1.4 var(--num);white-space:nowrap}.bar i{display:block;height:12px;padding:3px;background:var(--k)}.bar b{display:block;height:100%;max-width:100%}
+#list button{display:block;width:100%;text-align:left;background:none;color:var(--k);clip-path:none;padding:2px 6px 8px;margin:0 -6px;width:calc(100% + 12px)}#list button:hover{background:#fff}#list .bar{margin-top:4px}
+.big{font:700 44px/1 var(--num)}.off{background:#d42a12;color:#fff;padding:6px 10px;margin:10px 0}.say{margin:12px 0 4px;font-weight:700}
+#seats{display:grid;gap:3px;margin-top:10px}#seats button{min-height:30px;padding:0;clip-path:none;color:#121415;font:700 14px/1 var(--num)}#seats button[data-off]{background:#d42a12;color:#fff}#seats button[data-none]{background:#8b9292}
+#labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}#labels span{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;line-height:20px;padding:0 8px 0 7px;background:var(--k);color:#fff;border-left:4px solid var(--w);will-change:transform}#labels .bad{background:#d42a12}#labels .sel{background:var(--y);color:var(--k);border-color:var(--k);font-weight:700}
+#key{left:20px;bottom:20px;background:var(--k);color:#fff;font-size:14px;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}#key i{display:inline-block;width:14px;height:14px;margin-right:5px;vertical-align:-2px}#key u{display:inline-block;width:110px;height:12px;background:linear-gradient(90deg,#dfe4e2,#dde0c8 57%,#fff000 76%,#ff8a1c 90%,#f0290f);margin:0 6px;vertical-align:-1px}
+#osm{position:fixed;right:20px;bottom:20px;font-size:13px;color:#fff;background:#121415b0;padding:0 6px}#osm a{color:inherit}
+@media(max-width:900px){#path{left:8px;right:8px;top:auto;bottom:calc(38% + 14px);transform:none;flex-wrap:wrap}#top{left:8px;right:8px;top:8px;width:auto}#name{padding:8px 12px}h1{font-size:22px}#src{font-size:13px;padding:4px 12px}#src::before{height:4px;margin:-4px -12px 4px}.row{margin-top:3px}#side{left:8px;right:8px;width:auto;top:auto;bottom:8px;max-height:38%}#key,#osm{display:none}}
+</style></head><body>
+<canvas id="view" aria-label="大樓 3D 透視，點樓層、教室、電腦可以往裡面看"></canvas><div id="labels" aria-hidden="true"></div>
+<section id="top"><div id="name"><h1 id="title"></h1></div><p id="src" role="status"></p>
+<div class="row" id="metric"></div><div class="row"><button id="wires" aria-pressed="true">線路</button><button id="split" aria-pressed="true">樓層拆開</button><a class="b" href="index.html">回校園</a></div></section>
+<section id="path" aria-label="目前位置"></section><section id="side"></section>
+<section id="key"><span>低<u></u>高</span><span><i style="background:#d42a12"></i>斷線</span><span><i style="background:#59636a"></i>沒有資料</span></section>
+<div id="osm">外框 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></div>
+<script src="lib/three-bundle.js"></script><script src="lib/three-fx.js"></script><script src="data/layout.js"></script><script src="config.js"></script><script src="mock-status.js"></script><script src="building.js"></script>
+</body></html>

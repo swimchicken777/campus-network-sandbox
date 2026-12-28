@@ -1,0 +1,2291 @@
+{
+ "updatedAt": "2027-01-04T02:00:00.000Z",
+ "devices": {
+  "sw-1f": {
+   "up": true,
+   "speedMbps": 20000,
+   "inMbps": 6506.2,
+   "outMbps": 4337.4
+  },
+  "ap-1f-1": {
+   "up": true,
+   "clients": 22
+  },
+  "ap-1f-2": {
+   "up": true,
+   "clients": 13
+  },
+  "ap-1f-3": {
+   "up": true,
+   "clients": 9
+  },
+  "ap-1f-4": {
+   "up": true,
+   "clients": 5
+  },
+  "ap-1f-5": {
+   "up": true,
+   "clients": 27
+  },
+  "ap-1f-6": {
+   "up": true,
+   "clients": 34
+  },
+  "ap-1f-7": {
+   "up": true,
+   "clients": 22
+  },
+  "sw-2f": {
+   "up": true,
+   "speedMbps": 20000,
+   "inMbps": 4016,
+   "outMbps": 2677.4
+  },
+  "ap-2f-1": {
+   "up": true,
+   "clients": 23
+  },
+  "ap-2f-2": {
+   "up": true,
+   "clients": 11
+  },
+  "ap-2f-3": {
+   "up": true,
+   "clients": 28
+  },
+  "ap-2f-4": {
+   "up": true,
+   "clients": 5
+  },
+  "ap-2f-5": {
+   "up": true,
+   "clients": 9
+  },
+  "ap-2f-6": {
+   "up": true,
+   "clients": 5
+  },
+  "ap-2f-7": {
+   "up": true,
+   "clients": 15
+  },
+  "sw-3f": {
+   "up": true,
+   "speedMbps": 20000,
+   "inMbps": 6043,
+   "outMbps": 4028.7
+  },
+  "ap-3f-1": {
+   "up": true,
+   "clients": 35
+  },
+  "ap-3f-2": {
+   "up": true,
+   "clients": 22
+  },
+  "ap-3f-3": {
+   "up": true,
+   "clients": 39
+  },
+  "ap-3f-4": {
+   "up": true,
+   "clients": 12
+  },
+  "ap-3f-5": {
+   "up": true,
+   "clients": 5
+  },
+  "ap-3f-6": {
+   "up": true,
+   "clients": 19
+  },
+  "ap-3f-7": {
+   "up": true,
+   "clients": 9
+  },
+  "sw-4f": {
+   "up": true,
+   "speedMbps": 20000,
+   "inMbps": 1997.8,
+   "outMbps": 1331.9
+  },
+  "ap-4f-1": {
+   "up": true,
+   "clients": 16
+  },
+  "ap-4f-2": {
+   "up": true,
+   "clients": 18
+  },
+  "ap-4f-3": {
+   "up": true,
+   "clients": 27
+  },
+  "ap-4f-4": {
+   "up": true,
+   "clients": 12
+  },
+  "ap-4f-5": {
+   "up": true,
+   "clients": 25
+  },
+  "ap-4f-6": {
+   "up": false
+  },
+  "ap-4f-7": {
+   "up": true,
+   "clients": 16
+  },
+  "sw-5f": {
+   "up": true,
+   "speedMbps": 20000,
+   "inMbps": 1757,
+   "outMbps": 1171.3
+  },
+  "ap-5f-1": {
+   "up": true,
+   "clients": 17
+  },
+  "ap-5f-2": {
+   "up": true,
+   "clients": 31
+  },
+  "ap-5f-3": {
+   "up": true,
+   "clients": 29
+  },
+  "ap-5f-4": {
+   "up": true,
+   "clients": 19
+  },
+  "ap-5f-5": {
+   "up": true,
+   "clients": 30
+  },
+  "ap-5f-6": {
+   "up": true,
+   "clients": 12
+  },
+  "ap-5f-7": {
+   "up": true,
+   "clients": 29
+  }
+ },
+ "hosts": {
+  "1F-05-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 58.1,
+   "outMbps": 7,
+   "cpuPct": 6,
+   "diskPct": 32,
+   "ioMBps": 6.2
+  },
+  "1F-05-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 81.3,
+   "outMbps": 9.8,
+   "cpuPct": 6,
+   "diskPct": 52,
+   "ioMBps": 34.6
+  },
+  "1F-05-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 76.5,
+   "outMbps": 9.2,
+   "cpuPct": 5,
+   "diskPct": 72,
+   "ioMBps": 16.2
+  },
+  "1F-05-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 49.9,
+   "outMbps": 6,
+   "cpuPct": 8,
+   "diskPct": 39,
+   "ioMBps": 30.5
+  },
+  "1F-05-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 69.2,
+   "outMbps": 8.3
+  },
+  "1F-05-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 78.4,
+   "outMbps": 9.4
+  },
+  "1F-05-07": {
+   "up": false
+  },
+  "1F-05-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 88.6,
+   "outMbps": 10.6,
+   "cpuPct": 9,
+   "diskPct": 27,
+   "ioMBps": 21.8
+  },
+  "1F-05-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 63.3,
+   "outMbps": 7.6,
+   "cpuPct": 8,
+   "diskPct": 63,
+   "ioMBps": 17.1
+  },
+  "1F-05-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 50.5,
+   "outMbps": 6.1,
+   "cpuPct": 4,
+   "diskPct": 40,
+   "ioMBps": 2
+  },
+  "1F-05-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 65.3,
+   "outMbps": 7.8,
+   "cpuPct": 7,
+   "diskPct": 63,
+   "ioMBps": 18.3
+  },
+  "1F-05-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 79.7,
+   "outMbps": 9.6,
+   "cpuPct": 11,
+   "diskPct": 82,
+   "ioMBps": 19.7
+  },
+  "1F-05-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 44.7,
+   "outMbps": 5.4,
+   "cpuPct": 9,
+   "diskPct": 67,
+   "ioMBps": 33.5
+  },
+  "1F-05-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 60.7,
+   "outMbps": 7.3,
+   "cpuPct": 11,
+   "diskPct": 32,
+   "ioMBps": 16.7
+  },
+  "1F-05-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 63.5,
+   "outMbps": 7.6,
+   "cpuPct": 5,
+   "diskPct": 70,
+   "ioMBps": 14.7
+  },
+  "1F-05-16": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 53.8,
+   "outMbps": 6.5
+  },
+  "1F-05-17": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 46.3,
+   "outMbps": 5.6
+  },
+  "1F-05-18": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 41.2,
+   "outMbps": 4.9,
+   "cpuPct": 8,
+   "diskPct": 54,
+   "ioMBps": 12.5
+  },
+  "1F-10-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 229.2,
+   "outMbps": 366.7,
+   "cpuPct": 50,
+   "diskPct": 82,
+   "ioMBps": 58.5
+  },
+  "1F-10-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 129.1,
+   "outMbps": 206.6,
+   "cpuPct": 28,
+   "diskPct": 48,
+   "ioMBps": 57.8
+  },
+  "1F-10-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 5.8,
+   "outMbps": 9.2,
+   "cpuPct": 17,
+   "diskPct": 72,
+   "ioMBps": 90.3
+  },
+  "1F-10-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 38.9,
+   "outMbps": 62.3,
+   "cpuPct": 26,
+   "diskPct": 59,
+   "ioMBps": 89.9
+  },
+  "1F-10-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 134.4,
+   "outMbps": 215.1,
+   "cpuPct": 43,
+   "diskPct": 62,
+   "ioMBps": 167.7
+  },
+  "1F-10-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 221.6,
+   "outMbps": 354.6,
+   "cpuPct": 59,
+   "diskPct": 68,
+   "ioMBps": 42.9
+  },
+  "1F-10-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 0.1,
+   "outMbps": 0.2,
+   "cpuPct": 49,
+   "diskPct": 68,
+   "ioMBps": 6.8
+  },
+  "1F-10-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 97.3,
+   "outMbps": 155.8,
+   "cpuPct": 36,
+   "diskPct": 64,
+   "ioMBps": 28.1
+  },
+  "1F-10-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 116.8,
+   "outMbps": 186.9,
+   "cpuPct": 53,
+   "diskPct": 62,
+   "ioMBps": 64.9
+  },
+  "1F-10-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 5.3,
+   "outMbps": 8.5,
+   "cpuPct": 45,
+   "diskPct": 56,
+   "ioMBps": 66.1
+  },
+  "1F-10-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 7.3,
+   "outMbps": 11.7,
+   "cpuPct": 25,
+   "diskPct": 67,
+   "ioMBps": 47
+  },
+  "1F-10-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 178.9,
+   "outMbps": 286.3,
+   "cpuPct": 55,
+   "diskPct": 27,
+   "ioMBps": 119.1
+  },
+  "1F-10-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 2.8,
+   "outMbps": 4.5,
+   "cpuPct": 84,
+   "diskPct": 64,
+   "ioMBps": 82.1
+  },
+  "1F-10-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 249.7,
+   "outMbps": 399.6,
+   "cpuPct": 69,
+   "diskPct": 58,
+   "ioMBps": 96.2
+  },
+  "1F-10-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 71.4,
+   "outMbps": 114.2,
+   "cpuPct": 27,
+   "diskPct": 30,
+   "ioMBps": 108.9
+  },
+  "1F-10-16": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 151,
+   "outMbps": 241.6,
+   "cpuPct": 59,
+   "diskPct": 83,
+   "ioMBps": 98.1
+  },
+  "1F-10-17": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 41.5,
+   "outMbps": 66.5,
+   "cpuPct": 27,
+   "diskPct": 47,
+   "ioMBps": 96.8
+  },
+  "1F-10-18": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 18.3,
+   "outMbps": 29.4,
+   "cpuPct": 15,
+   "diskPct": 51,
+   "ioMBps": 5.1
+  },
+  "1F-10-19": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 125.5,
+   "outMbps": 200.7,
+   "cpuPct": 36,
+   "diskPct": 32,
+   "ioMBps": 85.4
+  },
+  "1F-10-20": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 1.8,
+   "outMbps": 2.9,
+   "cpuPct": 26,
+   "diskPct": 81,
+   "ioMBps": 96.7
+  },
+  "1F-10-21": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 109.9,
+   "outMbps": 175.8,
+   "cpuPct": 23,
+   "diskPct": 27,
+   "ioMBps": 32.6
+  },
+  "1F-10-22": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 39,
+   "outMbps": 62.4,
+   "cpuPct": 38,
+   "diskPct": 33,
+   "ioMBps": 53
+  },
+  "1F-10-23": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 2.7,
+   "outMbps": 4.4,
+   "cpuPct": 70,
+   "diskPct": 34,
+   "ioMBps": 135.9
+  },
+  "1F-10-24": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 130.3,
+   "outMbps": 208.5,
+   "cpuPct": 66,
+   "diskPct": 46,
+   "ioMBps": 44.7
+  },
+  "1F-10-25": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 108.3,
+   "outMbps": 173.2,
+   "cpuPct": 42,
+   "diskPct": 50,
+   "ioMBps": 111.1
+  },
+  "1F-10-26": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 21.5,
+   "outMbps": 34.4,
+   "cpuPct": 30,
+   "diskPct": 38,
+   "ioMBps": 139.6
+  },
+  "1F-10-27": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 46.8,
+   "outMbps": 74.8,
+   "cpuPct": 15,
+   "diskPct": 66,
+   "ioMBps": 63
+  },
+  "1F-10-28": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 0,
+   "outMbps": 0.1,
+   "cpuPct": 69,
+   "diskPct": 37,
+   "ioMBps": 101.1
+  },
+  "1F-10-29": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 38.9,
+   "outMbps": 62.3,
+   "cpuPct": 35,
+   "diskPct": 92,
+   "ioMBps": 12.8
+  },
+  "1F-10-30": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 140.1,
+   "outMbps": 224.2,
+   "cpuPct": 32,
+   "diskPct": 33,
+   "ioMBps": 98.6
+  },
+  "1F-10-31": {
+   "up": false
+  },
+  "1F-10-32": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 6.7,
+   "outMbps": 10.7,
+   "cpuPct": 45,
+   "diskPct": 42,
+   "ioMBps": 29.9
+  },
+  "1F-10-33": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 2.1,
+   "outMbps": 3.4,
+   "cpuPct": 82,
+   "diskPct": 31,
+   "ioMBps": 163.3
+  },
+  "1F-10-34": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 122.5,
+   "outMbps": 195.9,
+   "cpuPct": 64,
+   "diskPct": 68,
+   "ioMBps": 50.2
+  },
+  "1F-10-35": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 44.1,
+   "outMbps": 70.6,
+   "cpuPct": 60,
+   "diskPct": 52,
+   "ioMBps": 74
+  },
+  "1F-10-36": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 51.7,
+   "outMbps": 82.7,
+   "cpuPct": 31,
+   "diskPct": 28,
+   "ioMBps": 2.9
+  },
+  "1F-10-37": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 93.3,
+   "outMbps": 149.3,
+   "cpuPct": 48,
+   "diskPct": 26,
+   "ioMBps": 137.3
+  },
+  "1F-10-38": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 109.3,
+   "outMbps": 174.9,
+   "cpuPct": 30,
+   "diskPct": 74,
+   "ioMBps": 26
+  },
+  "1F-10-39": {
+   "up": false
+  },
+  "1F-10-40": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 215.2,
+   "outMbps": 344.4,
+   "cpuPct": 20,
+   "diskPct": 26,
+   "ioMBps": 61.3
+  },
+  "1F-10-41": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 130.3,
+   "outMbps": 208.5,
+   "cpuPct": 22,
+   "diskPct": 38,
+   "ioMBps": 83.3
+  },
+  "1F-10-42": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 86.6,
+   "outMbps": 138.5,
+   "cpuPct": 41,
+   "diskPct": 91,
+   "ioMBps": 53.8
+  },
+  "1F-10-43": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 45,
+   "outMbps": 72,
+   "cpuPct": 53,
+   "diskPct": 81,
+   "ioMBps": 64.4
+  },
+  "1F-10-44": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 127.8,
+   "outMbps": 204.4,
+   "cpuPct": 45,
+   "diskPct": 51,
+   "ioMBps": 98.7
+  },
+  "1F-10-45": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 48.2,
+   "outMbps": 77.1,
+   "cpuPct": 13,
+   "diskPct": 41,
+   "ioMBps": 58.4
+  },
+  "1F-10-46": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 7.4,
+   "outMbps": 11.8,
+   "cpuPct": 23,
+   "diskPct": 89,
+   "ioMBps": 61.8
+  },
+  "1F-10-47": {
+   "up": false
+  },
+  "1F-10-48": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 39.2,
+   "outMbps": 62.7,
+   "cpuPct": 46,
+   "diskPct": 37,
+   "ioMBps": 91.6
+  },
+  "2F-02-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 91.5,
+   "outMbps": 11,
+   "cpuPct": 10,
+   "diskPct": 85,
+   "ioMBps": 17.2
+  },
+  "2F-02-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 44.4,
+   "outMbps": 5.3
+  },
+  "2F-02-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 59.8,
+   "outMbps": 7.2,
+   "cpuPct": 8,
+   "diskPct": 58,
+   "ioMBps": 21.9
+  },
+  "2F-02-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 89.7,
+   "outMbps": 10.8,
+   "cpuPct": 15,
+   "diskPct": 25,
+   "ioMBps": 11.5
+  },
+  "2F-02-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 93.2,
+   "outMbps": 11.2,
+   "cpuPct": 7,
+   "diskPct": 41,
+   "ioMBps": 26.9
+  },
+  "2F-02-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 62.1,
+   "outMbps": 7.5,
+   "cpuPct": 4,
+   "diskPct": 25,
+   "ioMBps": 6.3
+  },
+  "2F-02-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 46.2,
+   "outMbps": 5.5,
+   "cpuPct": 9,
+   "diskPct": 86,
+   "ioMBps": 11.9
+  },
+  "2F-02-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 35.8,
+   "outMbps": 4.3,
+   "cpuPct": 6,
+   "diskPct": 66,
+   "ioMBps": 20.9
+  },
+  "2F-02-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 67,
+   "outMbps": 8,
+   "cpuPct": 10,
+   "diskPct": 60,
+   "ioMBps": 26
+  },
+  "2F-02-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 89.4,
+   "outMbps": 10.7
+  },
+  "2F-02-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 32.7,
+   "outMbps": 3.9
+  },
+  "2F-02-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 64.8,
+   "outMbps": 7.8,
+   "cpuPct": 6,
+   "diskPct": 71,
+   "ioMBps": 17.4
+  },
+  "2F-02-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 108.8,
+   "outMbps": 13.1,
+   "cpuPct": 15,
+   "diskPct": 29,
+   "ioMBps": 20.1
+  },
+  "2F-02-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52.2,
+   "outMbps": 6.3,
+   "cpuPct": 6,
+   "diskPct": 76,
+   "ioMBps": 17.1
+  },
+  "2F-02-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 45.8,
+   "outMbps": 5.5,
+   "cpuPct": 5,
+   "diskPct": 84,
+   "ioMBps": 7
+  },
+  "2F-02-16": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 60.1,
+   "outMbps": 7.2,
+   "cpuPct": 7,
+   "diskPct": 93,
+   "ioMBps": 5.9
+  },
+  "2F-02-17": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 41.6,
+   "outMbps": 5
+  },
+  "2F-02-18": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 65,
+   "outMbps": 7.8,
+   "cpuPct": 12,
+   "diskPct": 87,
+   "ioMBps": 11.8
+  },
+  "2F-10-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 263.3,
+   "outMbps": 31.6,
+   "cpuPct": 33,
+   "diskPct": 52,
+   "ioMBps": 7.3
+  },
+  "2F-10-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 231.4,
+   "outMbps": 27.8,
+   "cpuPct": 17,
+   "diskPct": 43,
+   "ioMBps": 25.4
+  },
+  "2F-10-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 163.7,
+   "outMbps": 19.6,
+   "cpuPct": 23,
+   "diskPct": 29,
+   "ioMBps": 19.5
+  },
+  "2F-10-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 398,
+   "outMbps": 47.8,
+   "cpuPct": 25,
+   "diskPct": 49,
+   "ioMBps": 13.5
+  },
+  "2F-10-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 224.8,
+   "outMbps": 27,
+   "cpuPct": 26,
+   "diskPct": 44,
+   "ioMBps": 23.9
+  },
+  "2F-10-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 424.8,
+   "outMbps": 51
+  },
+  "2F-10-07": {
+   "up": false
+  },
+  "2F-10-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 417.3,
+   "outMbps": 50.1,
+   "cpuPct": 33,
+   "diskPct": 72,
+   "ioMBps": 0.5
+  },
+  "2F-10-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 197.9,
+   "outMbps": 23.8,
+   "cpuPct": 29,
+   "diskPct": 74,
+   "ioMBps": 6.9
+  },
+  "2F-10-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 145.5,
+   "outMbps": 17.5,
+   "cpuPct": 16,
+   "diskPct": 69,
+   "ioMBps": 3.9
+  },
+  "2F-10-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 304.1,
+   "outMbps": 36.5,
+   "cpuPct": 22,
+   "diskPct": 46,
+   "ioMBps": 5.6
+  },
+  "2F-10-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 393.9,
+   "outMbps": 47.3,
+   "cpuPct": 7,
+   "diskPct": 71,
+   "ioMBps": 3.5
+  },
+  "2F-10-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 134.6,
+   "outMbps": 16.2,
+   "cpuPct": 17,
+   "diskPct": 93,
+   "ioMBps": 10.2
+  },
+  "2F-10-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 211.9,
+   "outMbps": 25.4,
+   "cpuPct": 19,
+   "diskPct": 72,
+   "ioMBps": 3.7
+  },
+  "2F-10-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 199,
+   "outMbps": 23.9,
+   "cpuPct": 7,
+   "diskPct": 35,
+   "ioMBps": 21.3
+  },
+  "2F-10-16": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 414.9,
+   "outMbps": 49.8,
+   "cpuPct": 43,
+   "diskPct": 93,
+   "ioMBps": 36.5
+  },
+  "2F-10-17": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 293,
+   "outMbps": 35.2,
+   "cpuPct": 22,
+   "diskPct": 28,
+   "ioMBps": 34.8
+  },
+  "2F-10-18": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 139.8,
+   "outMbps": 16.8
+  },
+  "3F-01-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 111.4,
+   "outMbps": 13.4,
+   "cpuPct": 12,
+   "diskPct": 80,
+   "ioMBps": 33.1
+  },
+  "3F-01-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 32.3,
+   "outMbps": 3.9,
+   "cpuPct": 11,
+   "diskPct": 34,
+   "ioMBps": 2.7
+  },
+  "3F-01-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 45.7,
+   "outMbps": 5.5,
+   "cpuPct": 15,
+   "diskPct": 25,
+   "ioMBps": 39.9
+  },
+  "3F-01-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 33.4,
+   "outMbps": 4
+  },
+  "3F-01-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 30.9,
+   "outMbps": 3.7
+  },
+  "3F-01-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 40.3,
+   "outMbps": 4.8,
+   "cpuPct": 4,
+   "diskPct": 34,
+   "ioMBps": 19.4
+  },
+  "3F-01-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 41.6,
+   "outMbps": 5,
+   "cpuPct": 7,
+   "diskPct": 60,
+   "ioMBps": 17
+  },
+  "3F-01-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 42.1,
+   "outMbps": 5.1,
+   "cpuPct": 5,
+   "diskPct": 88,
+   "ioMBps": 16.6
+  },
+  "3F-01-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 80.4,
+   "outMbps": 9.7
+  },
+  "3F-01-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 50.4,
+   "outMbps": 6.1,
+   "cpuPct": 8,
+   "diskPct": 35,
+   "ioMBps": 21.7
+  },
+  "3F-01-12": {
+   "up": false
+  },
+  "3F-01-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 46.3,
+   "outMbps": 5.6,
+   "cpuPct": 7,
+   "diskPct": 57,
+   "ioMBps": 5.5
+  },
+  "3F-01-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 109.9,
+   "outMbps": 13.2
+  },
+  "3F-01-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52,
+   "outMbps": 6.2
+  },
+  "3F-01-16": {
+   "up": false
+  },
+  "3F-01-17": {
+   "up": false
+  },
+  "3F-01-18": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 28.6,
+   "outMbps": 3.4
+  },
+  "3F-06-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 357.6,
+   "outMbps": 42.9
+  },
+  "3F-06-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 322.7,
+   "outMbps": 38.7
+  },
+  "3F-06-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 242.5,
+   "outMbps": 29.1
+  },
+  "3F-06-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 365.6,
+   "outMbps": 43.9,
+   "cpuPct": 6,
+   "diskPct": 30,
+   "ioMBps": 17.9
+  },
+  "3F-06-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 380.1,
+   "outMbps": 45.6,
+   "cpuPct": 26,
+   "diskPct": 40,
+   "ioMBps": 12.8
+  },
+  "3F-06-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 567.9,
+   "outMbps": 68.2
+  },
+  "3F-06-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 262.8,
+   "outMbps": 31.5,
+   "cpuPct": 46,
+   "diskPct": 65,
+   "ioMBps": 15.6
+  },
+  "3F-06-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 573.3,
+   "outMbps": 68.8
+  },
+  "3F-06-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 310.6,
+   "outMbps": 37.3,
+   "cpuPct": 31,
+   "diskPct": 33,
+   "ioMBps": 13.6
+  },
+  "3F-06-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 436.7,
+   "outMbps": 52.4
+  },
+  "3F-06-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 689.9,
+   "outMbps": 82.8,
+   "cpuPct": 25,
+   "diskPct": 57,
+   "ioMBps": 2.9
+  },
+  "3F-06-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 238.7,
+   "outMbps": 28.6,
+   "cpuPct": 38,
+   "diskPct": 90,
+   "ioMBps": 11.6
+  },
+  "3F-06-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 582.1,
+   "outMbps": 69.9,
+   "cpuPct": 35,
+   "diskPct": 28,
+   "ioMBps": 18.1
+  },
+  "3F-06-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 765.8,
+   "outMbps": 91.9,
+   "cpuPct": 71,
+   "diskPct": 57,
+   "ioMBps": 0.9
+  },
+  "3F-14-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 40.6,
+   "outMbps": 4.9,
+   "cpuPct": 7,
+   "diskPct": 28,
+   "ioMBps": 12.7
+  },
+  "3F-14-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 92.6,
+   "outMbps": 11.1,
+   "cpuPct": 10,
+   "diskPct": 96,
+   "ioMBps": 1.3
+  },
+  "3F-14-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 56.3,
+   "outMbps": 6.8
+  },
+  "3F-14-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 40.3,
+   "outMbps": 4.8,
+   "cpuPct": 5,
+   "diskPct": 31,
+   "ioMBps": 14.6
+  },
+  "3F-14-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 64.3,
+   "outMbps": 7.7
+  },
+  "3F-14-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 63.1,
+   "outMbps": 7.6
+  },
+  "3F-14-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 42.4,
+   "outMbps": 5.1
+  },
+  "3F-14-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 45.3,
+   "outMbps": 5.4,
+   "cpuPct": 6,
+   "diskPct": 38,
+   "ioMBps": 19.2
+  },
+  "3F-14-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 82.8,
+   "outMbps": 9.9,
+   "cpuPct": 10,
+   "diskPct": 32,
+   "ioMBps": 24.7
+  },
+  "3F-14-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 45.6,
+   "outMbps": 5.5,
+   "cpuPct": 7,
+   "diskPct": 82,
+   "ioMBps": 12.3
+  },
+  "3F-14-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 32.2,
+   "outMbps": 3.9,
+   "cpuPct": 6,
+   "diskPct": 30,
+   "ioMBps": 15.8
+  },
+  "3F-14-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 29.1,
+   "outMbps": 3.5,
+   "cpuPct": 6,
+   "diskPct": 72,
+   "ioMBps": 1.8
+  },
+  "3F-14-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 43.7,
+   "outMbps": 5.2,
+   "cpuPct": 9,
+   "diskPct": 37,
+   "ioMBps": 29.9
+  },
+  "3F-14-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 40.3,
+   "outMbps": 4.8,
+   "cpuPct": 13,
+   "diskPct": 56,
+   "ioMBps": 4.7
+  },
+  "3F-14-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52.8,
+   "outMbps": 6.3
+  },
+  "3F-20-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 92.3,
+   "outMbps": 11.1
+  },
+  "3F-20-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 81.1,
+   "outMbps": 9.7
+  },
+  "3F-20-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 28.8,
+   "outMbps": 3.5,
+   "cpuPct": 5,
+   "diskPct": 27,
+   "ioMBps": 2.6
+  },
+  "3F-20-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 38.9,
+   "outMbps": 4.7,
+   "cpuPct": 12,
+   "diskPct": 45,
+   "ioMBps": 17.6
+  },
+  "3F-20-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 46.3,
+   "outMbps": 5.6,
+   "cpuPct": 7,
+   "diskPct": 73,
+   "ioMBps": 22.4
+  },
+  "3F-20-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 43.3,
+   "outMbps": 5.2,
+   "cpuPct": 6,
+   "diskPct": 84,
+   "ioMBps": 11.5
+  },
+  "3F-20-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52.2,
+   "outMbps": 6.3
+  },
+  "3F-20-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 60.8,
+   "outMbps": 7.3,
+   "cpuPct": 8,
+   "diskPct": 64,
+   "ioMBps": 14.4
+  },
+  "3F-20-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 40.2,
+   "outMbps": 4.8
+  },
+  "3F-20-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 30.9,
+   "outMbps": 3.7,
+   "cpuPct": 7,
+   "diskPct": 72,
+   "ioMBps": 12.9
+  },
+  "3F-20-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 36,
+   "outMbps": 4.3,
+   "cpuPct": 6,
+   "diskPct": 45,
+   "ioMBps": 24.2
+  },
+  "3F-20-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52,
+   "outMbps": 6.2
+  },
+  "3F-20-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 68.9,
+   "outMbps": 8.3,
+   "cpuPct": 14,
+   "diskPct": 33,
+   "ioMBps": 35.2
+  },
+  "3F-20-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 68,
+   "outMbps": 8.2,
+   "cpuPct": 6,
+   "diskPct": 65,
+   "ioMBps": 4.9
+  },
+  "3F-20-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 53.2,
+   "outMbps": 6.4,
+   "cpuPct": 12,
+   "diskPct": 38,
+   "ioMBps": 4.2
+  },
+  "3F-20-16": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 58.7,
+   "outMbps": 7,
+   "cpuPct": 4,
+   "diskPct": 64,
+   "ioMBps": 17.3
+  },
+  "3F-20-17": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 81,
+   "outMbps": 9.7
+  },
+  "3F-20-18": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 87,
+   "outMbps": 10.4,
+   "cpuPct": 9,
+   "diskPct": 26,
+   "ioMBps": 10
+  },
+  "3F-20-19": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 51.7,
+   "outMbps": 6.2,
+   "cpuPct": 6,
+   "diskPct": 28,
+   "ioMBps": 7
+  },
+  "3F-20-20": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 40.3,
+   "outMbps": 4.8
+  },
+  "4F-02-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 42.2,
+   "outMbps": 5.1,
+   "cpuPct": 8,
+   "diskPct": 80,
+   "ioMBps": 20.6
+  },
+  "4F-02-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 39,
+   "outMbps": 4.7
+  },
+  "4F-02-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 73.8,
+   "outMbps": 8.9,
+   "cpuPct": 11,
+   "diskPct": 46,
+   "ioMBps": 18.6
+  },
+  "4F-02-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 39.5,
+   "outMbps": 4.7
+  },
+  "4F-02-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 66.5,
+   "outMbps": 8,
+   "cpuPct": 6,
+   "diskPct": 68,
+   "ioMBps": 25.7
+  },
+  "4F-02-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 33.6,
+   "outMbps": 4,
+   "cpuPct": 6,
+   "diskPct": 59,
+   "ioMBps": 20.3
+  },
+  "4F-02-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 43.3,
+   "outMbps": 5.2,
+   "cpuPct": 8,
+   "diskPct": 89,
+   "ioMBps": 2.8
+  },
+  "4F-02-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 81.5,
+   "outMbps": 9.8
+  },
+  "4F-02-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 94.1,
+   "outMbps": 11.3,
+   "cpuPct": 6,
+   "diskPct": 65,
+   "ioMBps": 27.1
+  },
+  "4F-02-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 44.9,
+   "outMbps": 5.4,
+   "cpuPct": 13,
+   "diskPct": 44,
+   "ioMBps": 25.3
+  },
+  "4F-02-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 46.7,
+   "outMbps": 5.6,
+   "cpuPct": 6,
+   "diskPct": 49,
+   "ioMBps": 0.2
+  },
+  "4F-02-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 62.6,
+   "outMbps": 7.5,
+   "cpuPct": 10,
+   "diskPct": 48,
+   "ioMBps": 12.5
+  },
+  "4F-02-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 42,
+   "outMbps": 5,
+   "cpuPct": 3,
+   "diskPct": 61,
+   "ioMBps": 21.2
+  },
+  "4F-02-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52.3,
+   "outMbps": 6.3,
+   "cpuPct": 8,
+   "diskPct": 26,
+   "ioMBps": 17.6
+  },
+  "4F-02-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 48.5,
+   "outMbps": 5.8,
+   "cpuPct": 6,
+   "diskPct": 34,
+   "ioMBps": 17.8
+  },
+  "4F-02-16": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 33.8,
+   "outMbps": 4.1,
+   "cpuPct": 6,
+   "diskPct": 69,
+   "ioMBps": 11.6
+  },
+  "4F-02-17": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 30.6,
+   "outMbps": 3.7,
+   "cpuPct": 5,
+   "diskPct": 71,
+   "ioMBps": 11.7
+  },
+  "4F-02-18": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52.9,
+   "outMbps": 6.4,
+   "cpuPct": 6,
+   "diskPct": 49,
+   "ioMBps": 14.5
+  },
+  "4F-10-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 28.7,
+   "outMbps": 3.4,
+   "cpuPct": 6,
+   "diskPct": 66,
+   "ioMBps": 9.3
+  },
+  "4F-10-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 91.8,
+   "outMbps": 11,
+   "cpuPct": 6,
+   "diskPct": 34,
+   "ioMBps": 16.2
+  },
+  "4F-10-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 57.7,
+   "outMbps": 6.9
+  },
+  "4F-10-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 67.3,
+   "outMbps": 8.1,
+   "cpuPct": 13,
+   "diskPct": 94,
+   "ioMBps": 35.7
+  },
+  "4F-10-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 79,
+   "outMbps": 9.5,
+   "cpuPct": 12,
+   "diskPct": 47,
+   "ioMBps": 10.4
+  },
+  "4F-10-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 31,
+   "outMbps": 3.7,
+   "cpuPct": 7,
+   "diskPct": 79,
+   "ioMBps": 20.1
+  },
+  "4F-10-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 44.5,
+   "outMbps": 5.3
+  },
+  "4F-10-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 33.1,
+   "outMbps": 4,
+   "cpuPct": 8,
+   "diskPct": 71,
+   "ioMBps": 23.8
+  },
+  "4F-10-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 30.9,
+   "outMbps": 3.7,
+   "cpuPct": 7,
+   "diskPct": 43,
+   "ioMBps": 3
+  },
+  "4F-10-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 33.3,
+   "outMbps": 4
+  },
+  "4F-10-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 28.6,
+   "outMbps": 3.4
+  },
+  "4F-10-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 45.5,
+   "outMbps": 5.5,
+   "cpuPct": 7,
+   "diskPct": 48,
+   "ioMBps": 35.7
+  },
+  "4F-10-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 45.8,
+   "outMbps": 5.5
+  },
+  "4F-10-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 39.2,
+   "outMbps": 4.7,
+   "cpuPct": 11,
+   "diskPct": 90,
+   "ioMBps": 15.4
+  },
+  "4F-10-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 90.8,
+   "outMbps": 10.9,
+   "cpuPct": 6,
+   "diskPct": 27,
+   "ioMBps": 16.9
+  },
+  "4F-10-16": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 69.5,
+   "outMbps": 8.3,
+   "cpuPct": 4,
+   "diskPct": 83,
+   "ioMBps": 17.8
+  },
+  "4F-10-17": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 108.6,
+   "outMbps": 13,
+   "cpuPct": 7,
+   "diskPct": 29,
+   "ioMBps": 17
+  },
+  "4F-10-18": {
+   "up": false
+  },
+  "4F-16-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 55.2,
+   "outMbps": 6.6
+  },
+  "4F-16-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 40.4,
+   "outMbps": 4.8,
+   "cpuPct": 12,
+   "diskPct": 86,
+   "ioMBps": 1.9
+  },
+  "4F-16-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 45.3,
+   "outMbps": 5.4,
+   "cpuPct": 8,
+   "diskPct": 96,
+   "ioMBps": 0.6
+  },
+  "4F-16-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 46.1,
+   "outMbps": 5.5,
+   "cpuPct": 4,
+   "diskPct": 93,
+   "ioMBps": 11
+  },
+  "4F-16-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 78.9,
+   "outMbps": 9.5,
+   "cpuPct": 6,
+   "diskPct": 42,
+   "ioMBps": 33.3
+  },
+  "4F-16-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 69.4,
+   "outMbps": 8.3,
+   "cpuPct": 15,
+   "diskPct": 63,
+   "ioMBps": 31.6
+  },
+  "4F-16-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 37,
+   "outMbps": 4.4
+  },
+  "4F-16-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 30,
+   "outMbps": 3.6,
+   "cpuPct": 6,
+   "diskPct": 56,
+   "ioMBps": 17.1
+  },
+  "4F-16-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 43.7,
+   "outMbps": 5.2,
+   "cpuPct": 4,
+   "diskPct": 52,
+   "ioMBps": 5.9
+  },
+  "4F-16-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 82.6,
+   "outMbps": 9.9
+  },
+  "4F-16-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 63.9,
+   "outMbps": 7.7,
+   "cpuPct": 13,
+   "diskPct": 39,
+   "ioMBps": 20.8
+  },
+  "4F-16-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 90.5,
+   "outMbps": 10.9,
+   "cpuPct": 15,
+   "diskPct": 92,
+   "ioMBps": 24
+  },
+  "4F-16-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 82.4,
+   "outMbps": 9.9,
+   "cpuPct": 5,
+   "diskPct": 33,
+   "ioMBps": 29.8
+  },
+  "4F-16-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 86.7,
+   "outMbps": 10.4
+  },
+  "5F-05-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 67,
+   "outMbps": 8,
+   "cpuPct": 14,
+   "diskPct": 26,
+   "ioMBps": 30.8
+  },
+  "5F-05-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 46.3,
+   "outMbps": 5.6,
+   "cpuPct": 12,
+   "diskPct": 70,
+   "ioMBps": 8.3
+  },
+  "5F-05-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 31.3,
+   "outMbps": 3.8,
+   "cpuPct": 10,
+   "diskPct": 27,
+   "ioMBps": 23.3
+  },
+  "5F-05-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 69.2,
+   "outMbps": 8.3,
+   "cpuPct": 9,
+   "diskPct": 26,
+   "ioMBps": 17.1
+  },
+  "5F-05-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 44.8,
+   "outMbps": 5.4,
+   "cpuPct": 10,
+   "diskPct": 29,
+   "ioMBps": 22.7
+  },
+  "5F-05-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 65.4,
+   "outMbps": 7.8,
+   "cpuPct": 14,
+   "diskPct": 30,
+   "ioMBps": 15.8
+  },
+  "5F-05-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 54,
+   "outMbps": 6.5,
+   "cpuPct": 8,
+   "diskPct": 25,
+   "ioMBps": 13.8
+  },
+  "5F-05-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52.3,
+   "outMbps": 6.3,
+   "cpuPct": 9,
+   "diskPct": 77,
+   "ioMBps": 7.1
+  },
+  "5F-05-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 90.7,
+   "outMbps": 10.9,
+   "cpuPct": 14,
+   "diskPct": 50,
+   "ioMBps": 29.9
+  },
+  "5F-05-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 35.9,
+   "outMbps": 4.3
+  },
+  "5F-05-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 49,
+   "outMbps": 5.9,
+   "cpuPct": 9,
+   "diskPct": 66,
+   "ioMBps": 3.4
+  },
+  "5F-05-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 92.6,
+   "outMbps": 11.1,
+   "cpuPct": 13,
+   "diskPct": 50,
+   "ioMBps": 26.1
+  },
+  "5F-05-13": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 62.9,
+   "outMbps": 7.5,
+   "cpuPct": 6,
+   "diskPct": 40,
+   "ioMBps": 23
+  },
+  "5F-05-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 43,
+   "outMbps": 5.2,
+   "cpuPct": 5,
+   "diskPct": 85,
+   "ioMBps": 15.4
+  },
+  "5F-05-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 33.2,
+   "outMbps": 4
+  },
+  "5F-05-16": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 70.6,
+   "outMbps": 8.5,
+   "cpuPct": 6,
+   "diskPct": 55,
+   "ioMBps": 26
+  },
+  "5F-05-17": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 50.2,
+   "outMbps": 6,
+   "cpuPct": 5,
+   "diskPct": 76,
+   "ioMBps": 11.2
+  },
+  "5F-05-18": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 89.8,
+   "outMbps": 10.8,
+   "cpuPct": 9,
+   "diskPct": 36,
+   "ioMBps": 8.3
+  },
+  "5F-21-01": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52.2,
+   "outMbps": 6.3,
+   "cpuPct": 7,
+   "diskPct": 36,
+   "ioMBps": 1.1
+  },
+  "5F-21-02": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 54.7,
+   "outMbps": 6.6,
+   "cpuPct": 6,
+   "diskPct": 91,
+   "ioMBps": 5.6
+  },
+  "5F-21-03": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 29.5,
+   "outMbps": 3.5,
+   "cpuPct": 7,
+   "diskPct": 84,
+   "ioMBps": 13.3
+  },
+  "5F-21-04": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 72.1,
+   "outMbps": 8.7,
+   "cpuPct": 10,
+   "diskPct": 26,
+   "ioMBps": 3.3
+  },
+  "5F-21-05": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 76.6,
+   "outMbps": 9.2,
+   "cpuPct": 6,
+   "diskPct": 48,
+   "ioMBps": 14.8
+  },
+  "5F-21-06": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 37.3,
+   "outMbps": 4.5,
+   "cpuPct": 6,
+   "diskPct": 41,
+   "ioMBps": 28.7
+  },
+  "5F-21-07": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 45.1,
+   "outMbps": 5.4
+  },
+  "5F-21-08": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 68.6,
+   "outMbps": 8.2,
+   "cpuPct": 14,
+   "diskPct": 42,
+   "ioMBps": 20.8
+  },
+  "5F-21-09": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 40.5,
+   "outMbps": 4.9
+  },
+  "5F-21-10": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 49.5,
+   "outMbps": 5.9,
+   "cpuPct": 6,
+   "diskPct": 45,
+   "ioMBps": 0.6
+  },
+  "5F-21-11": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 96.4,
+   "outMbps": 11.6,
+   "cpuPct": 13,
+   "diskPct": 25,
+   "ioMBps": 14.7
+  },
+  "5F-21-12": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 68.9,
+   "outMbps": 8.3,
+   "cpuPct": 7,
+   "diskPct": 33,
+   "ioMBps": 23.5
+  },
+  "5F-21-13": {
+   "up": false
+  },
+  "5F-21-14": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 45.7,
+   "outMbps": 5.5,
+   "cpuPct": 13,
+   "diskPct": 30,
+   "ioMBps": 14.6
+  },
+  "5F-21-15": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 46,
+   "outMbps": 5.5,
+   "cpuPct": 7,
+   "diskPct": 33,
+   "ioMBps": 15.7
+  },
+  "5F-21-16": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 102.3,
+   "outMbps": 12.3
+  },
+  "5F-21-17": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52.6,
+   "outMbps": 6.3,
+   "cpuPct": 9,
+   "diskPct": 69,
+   "ioMBps": 24.8
+  },
+  "5F-21-18": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52,
+   "outMbps": 6.2,
+   "cpuPct": 3,
+   "diskPct": 64,
+   "ioMBps": 8.6
+  },
+  "5F-21-19": {
+   "up": false
+  },
+  "5F-21-20": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 40.4,
+   "outMbps": 4.8,
+   "cpuPct": 10,
+   "diskPct": 30,
+   "ioMBps": 11.3
+  },
+  "5F-21-21": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 68.8,
+   "outMbps": 8.3
+  },
+  "5F-21-22": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 38.6,
+   "outMbps": 4.6,
+   "cpuPct": 9,
+   "diskPct": 41,
+   "ioMBps": 22
+  },
+  "5F-21-23": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 52,
+   "outMbps": 6.2
+  },
+  "5F-21-24": {
+   "up": true,
+   "speedMbps": 1000,
+   "inMbps": 108.6,
+   "outMbps": 13,
+   "cpuPct": 14,
+   "diskPct": 55,
+   "ioMBps": 3.2
+  }
+ }
+}

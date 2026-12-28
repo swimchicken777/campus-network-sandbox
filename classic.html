@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>校園網路沙盤</title>
+<style>
+:root{color-scheme:dark;--panel:#10262bf2;--ink:#f1f6f3;--mute:#a9bfbd;--line:#ffffff24;--hot:#ff8a4c}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0}
+body{overflow:hidden;background:#17363c;color:var(--ink);font:16px/1.5 "Noto Sans TC","Microsoft JhengHei",sans-serif}
+#view{position:fixed;inset:0;display:block;width:100%;height:100%;touch-action:none}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:40px;border:1px solid var(--line);background:#ffffff12;border-radius:8px;padding:4px 14px}
+button:hover{background:#ffffff26}button[aria-pressed=true]{background:var(--ink);color:#10262b;border-color:var(--ink)}
+:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--hot);height:28px;margin:0}
+.p{position:fixed;background:var(--panel);border-radius:12px;padding:14px 16px}
+#top{left:16px;top:16px;width:310px}h1{font-size:22px;line-height:1.2;margin:0 0 2px}p{margin:0}.m{color:var(--mute);font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.row button{flex:1 1 auto;padding:4px 10px;font-size:15px}
+#side{right:16px;top:16px;width:310px;max-height:calc(100% - 190px);overflow:auto}h2{font-size:19px;margin:0 0 4px}
+.bar{margin-top:9px;font-size:14px}.bar div{display:flex;justify-content:space-between}.bar i{display:block;height:8px;border-radius:4px;background:#ffffff1c;overflow:hidden}.bar b{display:block;height:100%;font-weight:400}
+.say{margin:10px 0;font-size:15px}label{display:block;font-size:15px;margin-top:10px}
+#time{left:16px;right:16px;bottom:16px;display:grid;grid-template-columns:auto 1fr auto;gap:4px 18px;align-items:center}
+#clock{font-size:34px;line-height:1;font-variant-numeric:tabular-nums;font-weight:700}#chart{width:100%;height:46px;display:block}
+#score{text-align:right}#score strong{font-size:26px;line-height:1.1;display:block;font-variant-numeric:tabular-nums}
+#labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}#labels span{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;padding:1px 7px;border-radius:6px;background:#10262bd0;will-change:transform}
+#labels span.bad{background:#a52a1c}#labels span.sel{outline:2px solid #ffd27a}
+#osm{position:fixed;right:16px;bottom:134px;font-size:13px;color:#e4eeea}#osm a{color:inherit}
+#err{position:fixed;inset:0;display:none;place-content:center;text-align:center;padding:24px;background:#17363c}
+@media(max-width:760px){#top{right:16px;width:auto;padding:10px 12px;top:8px;left:8px;right:8px}#top .m{display:none}#side{left:8px;right:8px;width:auto;top:auto;bottom:212px;max-height:32%;padding:10px 12px}#time{left:8px;right:8px;bottom:8px;grid-template-columns:auto 1fr}#mid{grid-column:1/-1;grid-row:2}#osm{top:166px;bottom:auto}}
+</style></head><body>
+<canvas id="view" aria-label="校園 3D 地圖，可拖曳旋轉、滾輪縮放、點大樓"></canvas><div id="labels" aria-hidden="true"></div>
+<section class="p" id="top"><h1>校園網路沙盤</h1><p class="m">大樓外框是真的地圖，網路線路、人數和流量全是假資料。</p>
+<div class="row" id="scenes"></div><p class="m" id="tip" style="margin-top:8px"></p>
+<div class="row"><button id="lwifi" aria-pressed="true">無線</button><button id="lwire" aria-pressed="true">有線</button><button id="lname" aria-pressed="true">名稱</button><button id="home">視角重設</button></div></section>
+<section class="p" id="side" aria-live="off"></section>
+<div id="osm">地圖 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></div>
+<section class="p" id="time"><div><div id="clock">10:00</div><button id="play" style="margin-top:8px">暫停</button></div>
+<div id="mid"><canvas id="chart"></canvas><input type="range" id="scrub" min="0" max="287" step="1" aria-label="時間"></div>
+<div id="score"><span class="m">今天不順人時</span><strong id="hours">0</strong><span class="m" id="cmp"></span></div></section>
+<div id="err"></div>
+<script src="lib/three-bundle.js"></script><script src="data/campus.js"></script><script src="sim.js"></script><script src="app-classic.js"></script>
+</body></html>

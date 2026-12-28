@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>校園網路沙盤</title>
+<style>
+:root{color-scheme:light;--k:#121415;--w:#e9ebe9;--y:#fff000;--mute:#565c5c;--num:Bahnschrift,"DIN Alternate","Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0}
+body{overflow:hidden;background:#0b0e0f;color:var(--k);font:16px/1.5 "Microsoft JhengHei","Noto Sans TC",sans-serif}
+#view{position:fixed;inset:0;display:block;width:100%;height:100%;touch-action:none}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:40px;border:0;border-radius:0;background:#2c3335;color:#fff;padding:4px 14px;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+button:hover{background:#4a5457}button[aria-pressed=true]{background:var(--y);color:var(--k);font-weight:700}
+:focus-visible{outline:3px solid #ff5a1f;outline-offset:-3px}
+input[type=range]{appearance:none;width:100%;height:28px;margin:0;background:linear-gradient(#0000 12px,#7d8584 12px 16px,#0000 16px)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:14px;height:28px;background:var(--y);border:3px solid var(--k)}input[type=range]::-moz-range-thumb{width:9px;height:22px;border-radius:0;background:var(--y);border:3px solid var(--k)}
+.p{position:fixed}p{margin:0}.m{color:var(--mute);font-size:14px}
+#top{left:20px;top:20px;width:300px}
+#name{background:var(--k);color:#fff;padding:14px 16px 12px;border-left:12px solid var(--y)}h1{font-size:30px;line-height:1.1;margin:0;font-weight:800;letter-spacing:.02em}#name p{font:15px/1.3 var(--num);color:#c9cfcd;margin-top:4px}
+#fake{background:var(--w);padding:8px 16px;font-size:14px}
+#fake::before{content:"";display:block;height:8px;margin:-8px -16px 8px;background:repeating-linear-gradient(-45deg,var(--y) 0 9px,var(--k) 9px 18px)}
+#scenes{display:grid;gap:3px;margin-top:10px}#scenes button{text-align:left;display:flex;justify-content:space-between;align-items:center;font-size:17px;padding:4px 16px}
+#scenes button[aria-pressed=true]::after{content:"";width:12px;height:12px;background:var(--k);rotate:45deg;margin-right:6px}
+#tip{background:var(--w);padding:7px 16px;margin-top:3px;color:var(--k)}
+.row{display:flex;flex-wrap:wrap;gap:3px;margin-top:10px}.row button{flex:1 1 28%;padding:4px 8px;font-size:15px}
+#side{right:20px;top:20px;width:310px;max-height:calc(100% - 190px);overflow:auto;background:var(--w);padding:0 16px 14px}
+h2{font-size:22px;line-height:1.25;margin:0 -16px 10px;padding:10px 16px;background:var(--y);border-bottom:4px solid var(--k);font-weight:800}
+.bar{margin-top:9px;font-size:15px}.bar div{display:flex;justify-content:space-between}.bar span+span{font:700 17px/1.4 var(--num)}.bar i{display:block;height:12px;padding:3px;background:var(--k)}.bar b{display:block;height:100%;max-width:100%}
+.say{margin:10px 0;font-size:15px}label{display:block;font-size:15px;margin-top:10px}
+#time{left:20px;right:20px;bottom:20px;display:grid;grid-template-columns:auto 1fr auto;align-items:stretch;background:var(--k);color:#fff}
+#tl{background:var(--y);color:var(--k);padding:10px 16px;display:grid;align-content:center;gap:6px}#clock{font:700 44px/1 var(--num);font-variant-numeric:tabular-nums}
+#mid{padding:12px 18px 6px}#chart{width:100%;height:46px;display:block}
+#score{padding:10px 18px;text-align:right;border-left:1px solid #ffffff30;align-content:center}#score .m{color:#c9cfcd}#score strong{font:700 32px/1.1 var(--num);display:block}
+#labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}#labels span{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;line-height:20px;padding:0 8px 0 7px;background:var(--k);color:#fff;border-left:4px solid var(--w);will-change:transform}
+#labels span.bad{background:#d42a12;border-color:#fff}#labels span.sel{background:var(--y);color:var(--k);border-color:var(--k);font-weight:700}
+#osm{position:fixed;right:20px;bottom:128px;font-size:13px;color:#fff;background:#121415b0;padding:0 6px}#osm a{color:inherit}
+#wipe{position:fixed;left:0;right:0;top:42%;height:112px;background:var(--y);border-block:10px solid var(--k);display:grid;place-content:center;font-size:52px;font-weight:800;line-height:1;pointer-events:none;visibility:hidden}
+#wipe.go{animation:w .95s cubic-bezier(.7,0,.2,1)}@keyframes w{0%{visibility:visible;clip-path:inset(0 100% 0 0)}35%,62%{visibility:visible;clip-path:inset(0)}100%{visibility:visible;clip-path:inset(0 0 0 100%)}}
+#err{position:fixed;inset:0;display:none;place-content:center;text-align:center;padding:24px;background:var(--y)}
+@media(max-height:760px) and (min-width:761px){#tip{display:none}#scenes button{min-height:36px}}
+@media(max-width:760px){#top{left:8px;right:8px;top:8px;width:auto}#name p,#tip{display:none}#name{padding:8px 12px}h1{font-size:22px}#fake{padding:4px 12px;font-size:13px}#fake::before{height:4px;margin:-4px -12px 4px}#scenes{grid-template-columns:1fr 1fr;margin-top:3px}#scenes button{font-size:15px;padding:4px 10px}#top .row{margin-top:3px}
+#side{left:8px;right:8px;width:auto;top:auto;bottom:182px;max-height:27%}h2{font-size:18px;padding:5px 16px}#time{left:8px;right:8px;bottom:8px;grid-template-columns:auto 1fr}#mid{grid-column:1/-1;grid-row:2;padding:8px 12px 0}#tl{grid-auto-flow:column;align-items:center}#clock{font-size:30px}#osm{right:8px;top:266px;bottom:auto}#wipe{font-size:34px}}
+@media(prefers-reduced-motion:reduce){#wipe.go{animation:none}}
+</style></head><body>
+<canvas id="view" aria-label="校園 3D 地圖，可拖曳旋轉、滾輪縮放、點大樓"></canvas><div id="labels" aria-hidden="true"></div>
+<section class="p" id="top"><div id="name"><h1>校園網路沙盤</h1><p>Campus Network Control</p></div><p id="fake">大樓外框是真的，線路、人數、流量全是假資料。</p>
+<div id="scenes"></div><p class="m" id="tip"></p>
+<div class="row"><button id="lwifi" aria-pressed="true">無線</button><button id="lwire" aria-pressed="true">有線</button><button id="lname" aria-pressed="true">名稱</button><button id="fx" aria-pressed="true">特效</button><button id="tour" aria-pressed="true">運鏡</button><button id="home">重設視角</button></div></section>
+<section class="p" id="side"></section>
+<div id="osm">地圖 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></div>
+<section class="p" id="time"><div id="tl"><div id="clock">10:00</div><button id="play">暫停</button></div>
+<div id="mid"><canvas id="chart"></canvas><input type="range" id="scrub" min="0" max="287" step="1" aria-label="時間"></div>
+<div id="score"><span class="m">今天不順人時</span><strong id="hours">0</strong><span class="m" id="cmp"></span></div></section>
+<div id="wipe" aria-hidden="true"></div><div id="err"></div>
+<script src="lib/three-bundle.js"></script><script src="lib/three-fx.js"></script><script src="data/campus.js"></script><script src="sim.js"></script><script src="app.js"></script>
+</body></html>
